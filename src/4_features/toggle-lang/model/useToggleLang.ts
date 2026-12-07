@@ -1,5 +1,5 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { addMessage } from '@entities/user/model/userSlice.ts';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppDispatch } from '@shared/lib/hooks/redux/useAppDispatch';
 import { save } from '@shared/lib/utils/storage/save';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';

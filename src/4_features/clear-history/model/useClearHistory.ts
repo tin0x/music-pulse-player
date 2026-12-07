@@ -1,8 +1,8 @@
-import useAuth from '@app/providers/auth/useAuth';
-import useLanguage from '@app/providers/language/useLanguage';
 import { useFetchFavoritesQuery } from '@entities/favorite';
+import { useAuth } from '@entities/user';
 import { useClearHistoryMutation } from '@features/clear-history/api/favoriteApi';
 import type { ApiError } from '@features/toggle-favorite';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppDispatch } from '@shared/lib/hooks/redux/useAppDispatch.ts';
 import { showToast } from '@shared/lib/slices/toast/model/toastSlice';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate';

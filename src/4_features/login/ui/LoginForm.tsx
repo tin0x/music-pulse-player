@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import useLogin from '@features/login/model/useLogin';
 import { LoginSchema } from '@features/login/schemas/LoginSchema';
 import classes from '@features/login/ui/LoginForm.module.scss';
 import { zodResolver } from '@hookform/resolvers/zod';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate';
 import Button from '@shared/ui/button/Button';
 import clsx from 'clsx';

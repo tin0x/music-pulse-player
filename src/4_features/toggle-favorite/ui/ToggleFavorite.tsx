@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { useToggleFavorite } from '@features/toggle-favorite/model/useToggleFavorite.ts';
 import type { ToggleFavoriteProps } from '@features/toggle-favorite/types.ts';
 import classes from '@features/toggle-favorite/ui/ToggleFavorite.module.scss';
 import IconHeart from '@shared/assets/icons/heart.svg?react';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import Button from '@shared/ui/button/Button.tsx';
 import clsx from 'clsx';

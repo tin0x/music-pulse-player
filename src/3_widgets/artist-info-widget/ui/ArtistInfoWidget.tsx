@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { ArtistDescription } from '@entities/artist';
 import { TrackList } from '@entities/track';
 import { PageSwitcher } from '@features/pagination-controls';
 import { usePagination } from '@features/pagination-controls/model/usePagination.ts';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import ArtistDescriptionSkeleton from '@shared/ui/skeletons/artist-description-skeleton/ArtistDescriptionSkeleton.tsx';

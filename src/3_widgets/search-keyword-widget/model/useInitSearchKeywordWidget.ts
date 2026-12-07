@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import {
   useGetArtistsFromSearchResultQuery,
   useGetTracksFromSearchResultQuery,
 } from '@entities/search/api/searchApi.ts';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useDebounce } from '@shared/lib/hooks/api/useDebounce.ts';
 import { useMemo, useState } from 'react';
 
@@ -10,7 +10,6 @@ export const useInitSearchKeywordWidget = () => {
   const [value, setValue] = useState('');
   const debouncedValue = useDebounce(value, 600);
   const isEmpty = debouncedValue.length <= 2;
-
   const { currentLanguage } = useLanguage();
 
   const {

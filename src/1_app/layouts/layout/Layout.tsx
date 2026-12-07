@@ -1,8 +1,8 @@
 import classes from '@app/layouts/layout/Layout.module.scss';
-import useLanguage from '@app/providers/language/useLanguage';
 import { HistoryControls } from '@features/toggle-app-history';
 import IconClose from '@shared/assets/icons/close.svg?react';
 import IconLogo from '@shared/assets/icons/logo.svg?react';
+import useLanguage from '@shared/context/language/useLanguage';
 import useScrollToTop from '@shared/lib/hooks/ui/useScrollToTop';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import Button from '@shared/ui/button/Button.tsx';

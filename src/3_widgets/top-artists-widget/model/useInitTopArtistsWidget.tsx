@@ -1,5 +1,5 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { ToggleFavorite } from '@features/toggle-favorite';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import { useCallback } from 'react';
 

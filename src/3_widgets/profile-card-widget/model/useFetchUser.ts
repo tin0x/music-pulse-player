@@ -1,5 +1,4 @@
-import useAuth from '@app/providers/auth/useAuth';
-import { useGetUserInfoQuery } from '@entities/user';
+import { useAuth, useGetUserInfoQuery } from '@entities/user';
 import { getMessage } from '@entities/user/model/selectors.ts';
 import { skipToken } from '@reduxjs/toolkit/query';
 import { useAppSelector } from '@shared/lib/hooks/redux/useAppSelector';

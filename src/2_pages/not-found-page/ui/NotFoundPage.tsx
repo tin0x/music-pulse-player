@@ -1,5 +1,5 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import classes from '@pages/not-found-page/ui/NotFoundPage.module.scss';
+import useLanguage from '@shared/context/language/useLanguage';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import React from 'react';
 import { useNavigate } from 'react-router-dom';

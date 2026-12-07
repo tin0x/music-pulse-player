@@ -1,10 +1,10 @@
+import { selectTracksByGenre } from '@entities/album/model/selectors.ts';
+import { selectTracksByArtistId } from '@entities/artist/model/selectors.ts';
 import { playNext } from '@entities/player/model/actions.ts';
+import type { AppStartListening } from '@entities/player/model/listeners/playerListener.ts';
+import { setTrack, togglePlay } from '@entities/player/model/playerSlice.ts';
 import { selectTracksByIds, selectTrendingTracks } from '@entities/track/model/selectors.ts';
 import type { Track } from '@entities/track/types.ts';
-import { selectTracksByGenre } from '@entities/album/model/selectors.ts';
-import { setTrack, togglePlay } from '@entities/player/model/playerSlice.ts';
-import type { AppStartListening } from '@entities/player/model/listeners/playerListener.ts';
-import { selectTracksByArtistId } from '@entities/artist/model/selectors.ts';
 
 export const setupPlayNext = (startListening: AppStartListening) => {
   startListening({

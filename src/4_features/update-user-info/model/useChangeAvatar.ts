@@ -1,7 +1,7 @@
-import useAuth from '@app/providers/auth/useAuth';
-import useLanguage from '@app/providers/language/useLanguage';
+import { useAuth } from '@entities/user';
 import { useUpdateUserInfoMutation } from '@features/update-user-info/api/userApi';
 import type { ApiError } from '@features/update-user-info/types';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppDispatch } from '@shared/lib/hooks/redux/useAppDispatch';
 import { showToast } from '@shared/lib/slices/toast/model/toastSlice';
 import React, { type RefObject } from 'react';

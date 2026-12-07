@@ -1,4 +1,4 @@
-import LanguageContext, { type LanguageType } from '@app/providers/language/LanguageContext';
+import LanguageContext, { type LanguageType } from '@shared/context/language/LanguageContext';
 import { load } from '@shared/lib/utils/storage/load';
 import { useState } from 'react';
 

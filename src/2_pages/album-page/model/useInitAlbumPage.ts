@@ -1,6 +1,6 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import type { TracksByGenreArgs } from '@entities/album/types.ts';
 import { genres, type GenreType, moodParams, sortingParams } from '@pages/album-page/model/constants.ts';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import { useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';

@@ -1,6 +1,6 @@
-import AuthContext from '@app/providers/auth/AuthContext';
-import useLanguage from '@app/providers/language/useLanguage';
+import { AuthContext } from '@entities/user';
 import supabase from '@shared/api/supabase/client';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppDispatch } from '@shared/lib/hooks/redux/useAppDispatch';
 import { showToast } from '@shared/lib/slices/toast/model/toastSlice';
 import type { Session } from '@supabase/supabase-js';
@@ -24,11 +24,11 @@ const AuthProvider = ({ children }: { children: React.ReactNode }) => {
           data: { session },
         } = await supabase.auth.getSession();
         setSession(session);
-        setIsLoading(false);
       } catch (error) {
         dispatch(showToast({ eventType: 'error', customMessage: errorMessages[currentLanguage] }));
         console.error(errorMessages[currentLanguage], error);
-        setIsLoading(false);
+      } finally {
+        setIsLoading(false)
       }
     };
 

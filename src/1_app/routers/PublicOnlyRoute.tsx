@@ -1,4 +1,4 @@
-import useAuth from '@app/providers/auth/useAuth';
+import { useAuth } from '@entities/user';
 import GlobalLoader from '@shared/ui/global-loader/GlobalLoader';
 import { Navigate, Outlet } from 'react-router-dom';
 

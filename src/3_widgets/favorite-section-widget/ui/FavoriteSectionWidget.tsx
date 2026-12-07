@@ -1,6 +1,6 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { ArtistSlider } from '@entities/artist';
 import { TrackList } from '@entities/track';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import FavoriteSectionSkeleton from '@shared/ui/skeletons/favorite-section-skeleton/FavoriteSectionSkeleton.tsx';

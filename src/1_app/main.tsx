@@ -1,7 +1,7 @@
 import { persistStore } from '@app/persistence/persistStore.ts';
 import { rehydrateStore } from '@app/persistence/rehydrateStore.ts';
-import AuthProvider from '@app/providers/auth/AuthProvider.tsx';
-import LanguageProvider from '@app/providers/language/LanguageProvider.tsx';
+import AuthProvider from '@app/providers/AuthProvider.tsx';
+import LanguageProvider from '@app/providers/LanguageProvider.tsx';
 import { ReduxProvider } from '@app/providers/ReduxProvider.tsx';
 import '@app/styles/styles.css';
 import { StrictMode } from 'react';

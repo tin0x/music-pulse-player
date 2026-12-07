@@ -1,4 +1,4 @@
-import useLanguage from '@app/providers/language/useLanguage';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useLocation, useNavigate } from 'react-router-dom';
 
 export const useInitErrorBoundaryPage = () => {

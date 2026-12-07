@@ -1,7 +1,7 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { getRecentlyPlayedTracks } from '@entities/player/model/selectors.ts';
 import type { Track } from '@entities/track/types.ts';
 import { TogglePlayback } from '@features/player-controls';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppSelector } from '@shared/lib/hooks/redux/useAppSelector.ts';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import { useCallback } from 'react';

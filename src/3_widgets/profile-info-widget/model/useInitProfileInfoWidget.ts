@@ -1,8 +1,7 @@
-import useAuth from '@app/providers/auth/useAuth';
-import useLanguage from '@app/providers/language/useLanguage';
 import { useFetchFavoritesQuery } from '@entities/favorite';
-import { useGetUserInfoQuery } from '@entities/user';
+import { useAuth, useGetUserInfoQuery } from '@entities/user';
 import { skipToken } from '@reduxjs/toolkit/query';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useState } from 'react';
 
 export const useInitProfileInfoWidget = () => {

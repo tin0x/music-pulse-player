@@ -1,9 +1,9 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { useRegisterForm } from '@features/register/model/useRegisterForm';
 import { type FormUser, RegisterSchema } from '@features/register/schemas/RegisterSchema';
 import classes from '@features/register/ui/RegisterForm.module.scss';
 import { zodResolver } from '@hookform/resolvers/zod';
 import IconAvatar from '@shared/assets/icons/avatar.svg?react';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import Button from '@shared/ui/button/Button.tsx';
 import clsx from 'clsx';

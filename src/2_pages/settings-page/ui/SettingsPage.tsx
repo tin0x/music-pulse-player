@@ -1,7 +1,7 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { ClearHistory } from '@features/clear-history';
 import { ToggleLang } from '@features/toggle-lang';
 import classes from '@pages/settings-page/ui/SettingsPage.module.scss';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useCleaningURL } from '@shared/lib/hooks/router/useCleaningURL.ts';
 import { useToggleTitle } from '@shared/lib/hooks/ui/useToggleTitle.ts';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';

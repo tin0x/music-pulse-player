@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { TrackList } from '@entities/track';
 import { PageSwitcher } from '@features/pagination-controls';
 import { usePagination } from '@features/pagination-controls/model/usePagination.ts';
 import { SortingSelect } from '@features/sorting-select';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import FilteredTracksSkeleton from '@shared/ui/skeletons/filtered-tracks-skeleton/FilteredTracksSkeleton.tsx';

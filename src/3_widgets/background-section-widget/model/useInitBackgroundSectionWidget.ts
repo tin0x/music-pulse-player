@@ -1,7 +1,6 @@
-import useAuth from '@app/providers/auth/useAuth';
 import { useGetArtistByIdQuery } from '@entities/artist/api/artistApi.ts';
 import { useGetTrackByIdQuery } from '@entities/track/api/trackApi.ts';
-import { useGetUserInfoQuery } from '@entities/user';
+import { useAuth, useGetUserInfoQuery } from '@entities/user';
 import { skipToken } from '@reduxjs/toolkit/query';
 import type { BackgroundSectionWidgetProps } from '@widgets/background-section-widget/types.ts';
 

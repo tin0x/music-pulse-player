@@ -1,6 +1,6 @@
-import useAuth from '@app/providers/auth/useAuth';
 import { useFetchFavoritesQuery } from '@entities/favorite';
 import type { ApiError } from '@entities/favorite/types';
+import { useAuth } from '@entities/user';
 import { useAddFavoriteMutation, useRemoveFavoriteMutation } from '@features/toggle-favorite/api/favoriteApi';
 
 export const useToggleFavorite = (type: 'track' | 'artist', id: string) => {

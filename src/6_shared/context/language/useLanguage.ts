@@ -1,4 +1,4 @@
-import LanguageContext from '@app/providers/language/LanguageContext';
+import LanguageContext from '@shared/context/language/LanguageContext';
 import { useContext } from 'react';
 
 const useLanguage = () => {

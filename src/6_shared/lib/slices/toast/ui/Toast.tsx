@@ -1,4 +1,4 @@
-import useLanguage from '@app/providers/language/useLanguage';
+import useLanguage from '@shared/context/language/useLanguage';
 import { useAppDispatch } from '@shared/lib/hooks/redux/useAppDispatch';
 import { useAppSelector } from '@shared/lib/hooks/redux/useAppSelector';
 import { toastType } from '@shared/lib/slices/toast/constants';

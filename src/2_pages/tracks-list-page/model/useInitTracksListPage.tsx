@@ -1,4 +1,4 @@
-import useLanguage from '@app/providers/language/useLanguage';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import { useParams } from 'react-router-dom';
 

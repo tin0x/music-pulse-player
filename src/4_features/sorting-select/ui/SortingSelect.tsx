@@ -1,7 +1,7 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { useFilterTracks } from '@features/sorting-select/model/useFilterTracks.ts';
 import type { SortingSelectProps } from '@features/sorting-select/types.ts';
 import classes from '@features/sorting-select/ui/SortingSelect.module.scss';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import clsx from 'clsx';
 import React from 'react';

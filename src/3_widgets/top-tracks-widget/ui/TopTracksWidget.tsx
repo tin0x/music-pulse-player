@@ -1,5 +1,5 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { TrackList } from '@entities/track';
+import useLanguage from '@shared/context/language/useLanguage';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import TopTracksSkeleton from '@shared/ui/skeletons/top-tracks-skeleton/TopTracksSkeleton.tsx';
 import { useFetchTrendingTracks } from '@widgets/top-tracks-widget/model/useFetchTrendingTracks.ts';

@@ -1,8 +1,8 @@
-import useLanguage from '@app/providers/language/useLanguage';
 import { ArtistList } from '@entities/artist';
 import type { ArtistProfile } from '@entities/artist/types.ts';
 import { TrackList } from '@entities/track';
 import type { Track } from '@entities/track/types.ts';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import QueryPlaceholder from '@shared/ui/query-placeholder/QueryPlaceholder.tsx';
 import ItemListSkeleton from '@shared/ui/skeletons/item-list-skeleton/ItemListSkeleton.tsx';

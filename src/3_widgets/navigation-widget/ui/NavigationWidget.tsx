@@ -1,4 +1,4 @@
-import useLanguage from '@app/providers/language/useLanguage';
+import useLanguage from '@shared/context/language/useLanguage';
 import { getTranslate } from '@shared/lib/utils/ui/getTranslate.ts';
 import NavigationWrapper from '@shared/ui/navigation-wrapper/NavigationWrapper.tsx';
 import { dataNavigation } from '@widgets/navigation-widget/model/constants.ts';
