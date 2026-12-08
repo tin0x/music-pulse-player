@@ -1,9 +1,9 @@
 import react from '@vitejs/plugin-react';
 import * as path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { defineConfig } from 'vite';
 import { ViteImageOptimizer } from 'vite-plugin-image-optimizer';
 import svgr from 'vite-plugin-svgr';
+import { defineConfig } from 'vitest/config';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -20,5 +20,8 @@ export default defineConfig({
       '@entities': path.resolve(__dirname, './src/5_entities'),
       '@shared': path.resolve(__dirname, './src/6_shared'),
     },
+  },
+  test: {
+    environment: 'jsdom',
   },
 });
